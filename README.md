@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <b>Clock ⏰ · Timer ⏳ · Media 🎵 · Clipboard 📋 · System monitor 📊 · Discord 💬 · Roblox 🎮</b><br>
+  <b>Clock ⏰ · Timer ⏳ · Media 🎵 · Clipboard 📋 · System 📊 · Screenshot 📸 · Recording 🎬 · AI 🤖 · Discord 💬 · Minecraft 🟩 · Roblox 🎮</b><br>
   Everything you want, in one small island at the top of your screen.
 </p>
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.36-0b7f74">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.1.0-0b7f74">
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4">
   <img alt="Updates" src="https://img.shields.io/badge/updates-automatic-2ea043">
   <img alt="Plan" src="https://img.shields.io/badge/plan-Free-6e7781">
@@ -54,7 +54,7 @@ It is built for people who switch constantly between windows to check the time, 
 
 ## ✨ Highlights
 
-- 🧩 **One toolbar, eleven modules.** Clock, timer, song recognition, media player, clipboard history, notes, system monitor, task manager, Discord, Roblox and settings.
+- 🧩 **One toolbar, fourteen modules.** Clock, timer, song recognition, media player, clipboard history, notes, system monitor, task manager, screenshot, screen recording, AI assistant, Discord, Minecraft and Roblox.
 - 🪶 **Stays out of the way.** Collapsed by default, expanded only on demand.
 - 🎨 **Looks native to your desktop.** Automatic light and dark behaviour, frosted glass or minimal surface, five accent colours.
 - 🔄 **Keeps itself current.** Built-in update check with a visible status.
@@ -63,7 +63,7 @@ It is built for people who switch constantly between windows to check the time, 
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="assets/IceLand.png" alt="Collapsed island" height="60">
+  <img src="assets/island.png" alt="Collapsed island" height="60">
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@ It is built for people who switch constantly between windows to check the time, 
 
 ### Updating
 
-Mochisland checks for updates in the background. The status is shown next to the toolbar, for example **Up to date · v1.0.36**. No manual action is needed.
+Mochisland checks for updates in the background. The status is shown next to the toolbar, for example **Up to date · v1.1.0**. No manual action is needed.
 
 ### Uninstalling
 
@@ -156,6 +156,26 @@ A plain text pad for quick thoughts, commands and reminders. Notes are saved on 
 
 Running processes ordered by memory usage, each with its size and a close button. **Run program** launches an application or command.
 
+### 📸 Screenshot and snip
+
+Drag a region of the screen to capture it. The panel then offers **Copy image**, **Copy text** (the words in the picture are recognised), **Search** and **Translate**, plus **Save**. Esc cancels a snip before anything is captured.
+
+### 🎬 Screen recording
+
+Record the screen to MP4 or WebM. Pick Light, Balanced or High quality, native, 1080p or 720p resolution, 30 or 60 frames per second, and a bit rate from 4 to 120 Mb/s. The capture is previewed inside the island while it records, a recording chip hangs under the collapsed island, and **Open recordings folder** takes you to `Videos\Mochisland`.
+
+**Instant replay** keeps the last 30 seconds, one minute or two minutes in memory, and **Save replay** writes that buffer out after the moment has passed without stopping anything else.
+
+### 🤖 AI assistant
+
+Chat with a model inside the island. Providers: Ollama on your own PC, GitHub Copilot with GitHub sign-in, Claude, Codex CLI, OpenCode, Google Gemini and any OpenAI-compatible API. Save several profiles — when one is rate limited, the next is used for that reply. Markdown and code blocks are rendered, code can be copied, and complete files can be saved.
+
+Assistant actions that touch files or run commands ask for permission first and are written to an activity log. Keys are stored encrypted on your PC, and a chat is only sent to the provider you chose.
+
+### 🎮 Minecraft
+
+Start the game and the island shows your session: server address, players online, version and ping, or the name of your singleplayer world. **Launch Minecraft** opens the game from a profile or instance folder, and **Force close** ends a session that will not quit.
+
 ### ⚙️ Settings
 
 <p align="center"><img src="assets/themes.png" alt="Settings" width="340"></p>
@@ -189,7 +209,10 @@ The Roblox module detects a running game automatically and shows the current gam
 |---|---|
 | 🌗 Island theme | Auto, Night, Dawn, Day, Dusk, Black |
 | 🧊 Surface | Frosted glass, Minimal |
-| 🎨 Island colour | Sky, Violet, Teal, Green, Amber |
+| 🎨 Island colour | Sky, Violet, Teal, Green, Amber, Rose, Ice, Graphite, or any colour you pick |
+| 🌈 Gradient | Blend a second colour across the island |
+| 📐 Collapsed style | Notch (default) or Pill |
+| ➖ Bottom outline | On or off, in the island colour or one of its own |
 
 **Auto** follows your system appearance.
 
@@ -201,6 +224,8 @@ The Roblox module detects a running game automatically and shows the current gam
 | 📝 Notes | On your PC |
 | 🔑 Discord Client ID and Client Secret | On your PC |
 | 📊 System statistics and process list | Read locally and never uploaded |
+| 🎬 Recordings | Written to your Videos\\Mochisland folder, never uploaded |
+| 🤖 AI keys and profiles | Encrypted on your PC |
 | 🌐 Weather, song recognition, updates | Require an internet connection |
 
 ## 🛠️ Troubleshooting
@@ -211,7 +236,8 @@ The Roblox module detects a running game automatically and shows the current gam
 | Weather or world clocks look stale | Check your internet connection. |
 | Discord will not connect | Confirm `http://localhost` is saved under OAuth2 → Redirects and that the Client ID and Secret match the same application. |
 | Roblox regions are unavailable | Region data depends on Voidstrap. The rest of the panel works without it. |
-| The island is hidden | Click the area at the top of the screen where the pill normally sits. |
+| The island is hidden | Click the area at the top of the screen where the island normally sits. |
+| The notch is not what you want | Settings → Collapsed style → Pill. |
 
 ## ❓ FAQ
 
@@ -225,7 +251,7 @@ Depends on the functions running and if browser hardware acceleration is enabled
 Soon.
 
 **👤 Do I need to sign in?**  
-Yes for Discord only.
+For Discord, and for the AI providers that need a key or a GitHub sign-in. Ollama runs locally with no account.
 
 ## 🐛 Reporting issues
 
@@ -237,6 +263,16 @@ Open an [issue](../../issues) and include:
 - A screenshot if the problem is visual
 
 ## 📝 Changelog
+
+### 1.1.0
+
+- Renamed to **Mochisland**.
+- The collapsed island is now a **notch** by default; the pill is still one press away in Settings.
+- New **Screenshot** module with text recognition, search and translation.
+- New **Screen recording** module with instant replay and a live preview on the island.
+- New **AI assistant** with several providers, saved profiles and a permission log.
+- New **Minecraft** module for session, server and player details.
+- Windows notifications in the island, custom colours, gradients and a bar colour.
 
 Release notes are published on the [Releases](../../releases) page.
 
