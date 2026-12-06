@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/Dinoul/Mochisland/releases/latest">
-    <img src="https://img.shields.io/badge/Download_for_Windows-1.3.0-0b7f74?style=for-the-badge&logo=windows&logoColor=white" alt="Download Mochisland 1.3.0 for Windows">
+    <img src="https://img.shields.io/github/v/release/Dinoul/Mochisland?style=for-the-badge&label=Download&color=0b7f74&logo=windows&logoColor=white" alt="Download the latest Mochisland release for Windows">
   </a>
 </p>
 
@@ -83,9 +83,9 @@ are doing.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/tasks.png" alt="Task manager" width="100%"><br>
-      <b>Tasks</b><br>
-      <sub>See what is running and what it costs</sub>
+      <img src="assets/roblox.png" alt="Roblox" width="100%"><br>
+      <b>Roblox</b><br>
+      <sub>Current game, server and ping</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="assets/themes.png" alt="Theme picker" width="100%"><br>
@@ -112,12 +112,12 @@ are doing.
 **Windows 10 or 11, 64-bit.** No account, no subscription.
 
 1. Open the **[latest release](https://github.com/Dinoul/Mochisland/releases/latest)**.
-2. Download **Mochisland-Setup-1.3.0.exe** and run it.
+2. Download the latest installer and run it.
 3. Mochisland installs for your user and appears at the top of your screen.
-4. Allow notifications and accept the administrator prompt to get alerts.
+4. Allow notifications for Mochisland when Windows asks.
 
 > **Updates are automatic.** Mochisland checks in the background and shows the
-> result next to the toolbar — `Up to date · v1.3.0`. You do not need to
+> result next to the toolbar — `Up to date`. You do not need to
 > reinstall by hand.
 
 <details>
@@ -135,7 +135,7 @@ unless you remove the app's data manually.
 | :---: | --- | --- |
 | ⏰ | **Clock** | Local time, date, weather and world clocks |
 | ⏳ | **Timer** | Countdown presets from 1 to 60 minutes |
-| 🎧 | **Identify song** | Recognises the track playing nearby |
+| 🎧 | **Identify song** | Identifies the track playing nearby (needs Python + shazamio) |
 | 🎵 | **Media** | Play, pause, skip, seek and volume for any media session |
 | 📋 | **Clipboard** | Recent copies, one click away |
 | 📝 | **Notes** | A quick scratchpad saved on this PC |
@@ -154,10 +154,10 @@ Open the gear inside the island to change how it looks:
 
 - **Six island themes** — Auto, Night, Dawn, Day, Dusk and Black.
 - **Two surfaces** — frosted glass or minimal.
-- **Eight accents** — Sky, Violet, Teal, Green, Amber, Rose, Ice and Graphite.
+- **Accent colours** — pick the highlight that suits your desktop.
 
-The island follows your Windows light or dark setting on **Auto**, and the
-notch picks up the colour of whatever is playing.
+**Auto** follows the clock — dawn, day, dusk and night — so the island shifts
+through the day. The notch also picks up the colour of whatever is playing.
 
 ## FAQ
 
@@ -173,8 +173,8 @@ Roblox use your own accounts only for the integrations you choose to set up.
 <summary><b>Where is my data stored?</b></summary>
 
 Notes, clipboard history and integration credentials are stored locally on
-your PC. Weather, song recognition and update checks need an internet
-connection; nothing else leaves the machine.
+your PC. Weather, song recognition, game-server status and the AI assistant
+use the internet when you use them; nothing else leaves the machine.
 
 </details>
 
@@ -196,7 +196,6 @@ media and notification APIs on both.
 
 ## Links
 
-- **[Download the latest release](https://github.com/Dinoul/Mochisland/releases/latest)**
 - **[Website](https://dinoul.github.io/hyperisland.github.io/)**
 - **[All releases](https://github.com/Dinoul/Mochisland/releases)**
 - **[Report an issue](https://github.com/Dinoul/Mochisland/issues)**
