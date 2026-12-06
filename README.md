@@ -34,13 +34,10 @@ timer. Click it and it opens into the module you need — then folds away when
 you are done.
 
 It replaces the usual window shuffle: skip a track, copy something from your
-clipboard, start a timer, see what is eating your RAM, grab a screenshot or ask
+clipboard, start a timer, check CPU and memory, grab a screenshot or ask
 the built-in assistant — all from the same surface, without breaking what you
 are doing.
 
-<p align="center">
-  <img src="assets/island.png" alt="The collapsed Mochisland pill" width="250">
-</p>
 
 ## Screenshots
 
@@ -54,7 +51,7 @@ are doing.
     <td width="50%" align="center" valign="top">
       <img src="assets/system.png" alt="System monitor" width="100%"><br>
       <b>System</b><br>
-      <sub>CPU, GPU, RAM, disk and battery, live</sub>
+      <sub>CPU, GPU, RAM and disk, live</sub>
     </td>
   </tr>
   <tr>
@@ -116,7 +113,6 @@ unless you remove the app's data manually.
 | 📋 | **Clipboard** | Recent copies, one click away |
 | 📝 | **Notes** | A quick scratchpad saved on this PC |
 | 📊 | **System** | Live CPU, GPU, RAM, disk and battery readings |
-| ⚙️ | **Tasks** | Running processes and their memory use |
 | 📸 | **Screenshot** | Capture a region of the screen |
 | 🎬 | **Recording** | Record your screen without leaving the island |
 | 🤖 | **AI** | Copilot and Codex, built into the island |
@@ -149,8 +145,8 @@ Roblox use your own accounts only for the integrations you choose to set up.
 <summary><b>Where is my data stored?</b></summary>
 
 Notes, clipboard history and integration credentials are stored locally on
-your PC. Weather, song recognition, game-server status and the AI assistant
-use the internet when you use them; nothing else leaves the machine.
+your PC. Weather, song recognition, game-server status, the AI assistant and the
+automatic update check use the internet; nothing else leaves the machine.
 
 </details>
 
