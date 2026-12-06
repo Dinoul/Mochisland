@@ -47,33 +47,9 @@ are doing.
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/clock.png" alt="Clock, weather and world clocks" width="100%"><br>
-      <b>Clock</b><br>
-      <sub>Time, date, weather and world clocks at a glance</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/timer.png" alt="Timer with presets" width="100%"><br>
-      <b>Timer</b><br>
-      <sub>One tap for 1–60 minutes, or set your own</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
       <img src="assets/media.png" alt="Media player" width="100%"><br>
       <b>Media</b><br>
       <sub>Control whatever is playing, with artwork and progress</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/clipboard.png" alt="Clipboard history" width="100%"><br>
-      <b>Clipboard</b><br>
-      <sub>Your recent copies, one click away</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <img src="assets/notes.png" alt="Quick notes" width="100%"><br>
-      <b>Notes</b><br>
-      <sub>A scratchpad that stays on your PC</sub>
     </td>
     <td width="50%" align="center" valign="top">
       <img src="assets/system.png" alt="System monitor" width="100%"><br>
@@ -83,26 +59,26 @@ are doing.
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/roblox.png" alt="Roblox" width="100%"><br>
-      <b>Roblox</b><br>
-      <sub>Current game, server and ping</sub>
+      <img src="assets/timer.png" alt="Timer with presets" width="100%"><br>
+      <b>Timer</b><br>
+      <sub>One tap for 1–60 minutes, or set your own</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/themes.png" alt="Theme picker" width="100%"><br>
-      <b>Themes</b><br>
-      <sub>Six island moods, two surfaces and colour accents</sub>
+      <img src="assets/notes.png" alt="Quick notes" width="100%"><br>
+      <b>Notes</b><br>
+      <sub>A scratchpad that stays on your PC</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img src="assets/identify-song.png" alt="Identify song" width="100%"><br>
-      <b>Identify song</b><br>
-      <sub>Name the track playing around you</sub>
+      <img src="assets/themes.png" alt="Theme picker" width="100%"><br>
+      <b>Themes</b><br>
+      <sub>Six island moods and two surface styles</sub>
     </td>
     <td width="50%" align="center" valign="top">
-      <img src="assets/discord.png" alt="Discord setup" width="100%"><br>
-      <b>Discord</b><br>
-      <sub>Rich presence, linked in a couple of fields</sub>
+      <img src="assets/weather.png" alt="Weather panel" width="100%"><br>
+      <b>Weather</b><br>
+      <sub>Forecast, wind, humidity and pressure</sub>
     </td>
   </tr>
 </table>
