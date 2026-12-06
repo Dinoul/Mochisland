@@ -23,7 +23,7 @@
       <stop offset="0.55" stop-color="#de2a2a"/>
       <stop offset="1" stop-color="#ad1414"/>
     </linearGradient>
-    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="fur" gradientUnits="userSpaceOnUse" x1="0" y1="68" x2="0" y2="126">
       <stop offset="0" stop-color="#ffffff"/>
       <stop offset="1" stop-color="#dde3ee"/>
     </linearGradient>
@@ -63,20 +63,25 @@
     <g transform="translate(467 0)"><path d="M0 0 L26 0 L26 100 L0 100 Z"/></g>
   </g>
 
-  <g transform="translate(880 38)">
-    <ellipse cx="112" cy="200" rx="82" ry="9" fill="#000000" opacity="0.35" filter="url(#soft)"/>
-    <g filter="url(#hatShadow)">
-      <path d="M26 96 C 26 50 64 22 111 22 C 158 22 196 50 196 96 L 196 156 C 196 178 178 190 158 183 C 145 178 140 190 126 188 C 112 186 108 176 94 180 C 74 186 26 182 26 156 Z" fill="url(#body)"/>
+  <g transform="translate(864 42) scale(0.92)">
+    <ellipse cx="120" cy="250" rx="74" ry="8" fill="#000000" opacity="0.4" filter="url(#soft)"/>
+    <path d="M30 128 C30 70 66 30 120 30 C174 30 210 70 210 128 L210 202 C210 222 198 234 184 228 C172 223 168 212 156 216 C144 220 144 234 130 234 C116 234 114 220 102 218 C90 216 86 230 72 232 C58 234 52 220 42 216 C34 213 30 220 30 210 Z" fill="url(#body)"/>
+    <ellipse cx="94" cy="140" rx="10.5" ry="12" fill="#1a2130"/>
+    <ellipse cx="146" cy="140" rx="10.5" ry="12" fill="#1a2130"/>
+    <ellipse cx="90.6" cy="135.6" rx="2.6" ry="2.9" fill="#ffffff" opacity="0.5"/>
+    <ellipse cx="142.6" cy="135.6" rx="2.6" ry="2.9" fill="#ffffff" opacity="0.5"/>
+    <path d="M24 104 C30 56 70 18 132 8 C178 4 204 32 210 66 C213 84 224 96 240 100 C252 103 256 112 248 120 C240 128 224 122 216 112 C211 105 207 99 203 92 L198 104 L24 104 Z" fill="url(#hat)"/>
+    <path d="M196 80 C206 92 216 100 228 104" fill="none" stroke="#7f1d1d" stroke-width="3" opacity="0.3" stroke-linecap="round"/>
+    <g>
+      <rect x="16" y="74" width="188" height="36" rx="18" fill="url(#fur)" transform="rotate(-6 110 92)"/>
+      <circle cx="30" cy="104" r="13" fill="url(#fur)"/><circle cx="54" cy="109" r="14" fill="url(#fur)"/>
+      <circle cx="78" cy="112" r="14" fill="url(#fur)"/><circle cx="102" cy="113" r="14" fill="url(#fur)"/>
+      <circle cx="126" cy="113" r="14" fill="url(#fur)"/><circle cx="150" cy="111" r="14" fill="url(#fur)"/>
+      <circle cx="174" cy="107" r="13.5" fill="url(#fur)"/><circle cx="196" cy="103" r="12" fill="url(#fur)"/>
     </g>
-    <ellipse cx="96" cy="124" rx="8.6" ry="9.2" fill="#1a2130"/>
-    <ellipse cx="136" cy="124" rx="8.6" ry="9.2" fill="#1a2130"/>
-    <ellipse cx="93.4" cy="120.8" rx="2.1" ry="2.3" fill="#ffffff" opacity="0.45"/>
-    <ellipse cx="133.4" cy="120.8" rx="2.1" ry="2.3" fill="#ffffff" opacity="0.45"/>
-    <path d="M26 90 C 32 44 76 8 126 8 C 174 8 208 34 216 66 C 219 76 214 84 206 85 C 198 86 192 80 191 72 C 188 56 176 44 160 40 C 168 56 166 74 156 88 Z" fill="url(#hat)"/>
-    <path d="M114 24 C 128 42 140 62 149 80" fill="none" stroke="#7f1d1d" stroke-width="3" opacity="0.30" stroke-linecap="round"/>
-    <rect x="12" y="80" width="190" height="36" rx="18" fill="url(#fur)" transform="rotate(-4 107 98)"/>
-    <circle cx="222" cy="68" r="21" fill="url(#pom)"/>
-    <path d="M206 55 C 213 51 221 50 229 53" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6" stroke-linecap="round"/>
+    <circle cx="250" cy="120" r="21" fill="url(#pom)"/>
+    <path d="M234 108 C241 103 249 102 257 105" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6" stroke-linecap="round"/>
+  
   </g>
 
   <rect x="110" y="246" width="96" height="3" rx="1.5" fill="#2dd4bf" opacity="0.55"/>
