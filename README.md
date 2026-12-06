@@ -90,7 +90,7 @@ are doing.
     <td width="50%" align="center" valign="top">
       <img src="assets/themes.png" alt="Theme picker" width="100%"><br>
       <b>Themes</b><br>
-      <sub>Six island moods, two surfaces, five accents</sub>
+      <sub>Six island moods, two surfaces and colour accents</sub>
     </td>
   </tr>
   <tr>
@@ -137,7 +137,7 @@ unless you remove the app's data manually.
 | ⏳ | **Timer** | Countdown presets from 1 to 60 minutes |
 | 🎧 | **Identify song** | Recognises the track playing nearby |
 | 🎵 | **Media** | Play, pause, skip, seek and volume for any media session |
-| 📋 | **Clipboard** | Searchable history with one-click copy |
+| 📋 | **Clipboard** | Recent copies, one click away |
 | 📝 | **Notes** | A quick scratchpad saved on this PC |
 | 📊 | **System** | Live CPU, GPU, RAM, disk and battery readings |
 | ⚙️ | **Tasks** | Running processes and their memory use |
@@ -154,7 +154,7 @@ Open the gear inside the island to change how it looks:
 
 - **Six island themes** — Auto, Night, Dawn, Day, Dusk and Black.
 - **Two surfaces** — frosted glass or minimal.
-- **Five accents** — Sky, Violet, Teal, Green and Amber.
+- **Eight accents** — Sky, Violet, Teal, Green, Amber, Rose, Ice and Graphite.
 
 The island follows your Windows light or dark setting on **Auto**, and the
 notch picks up the colour of whatever is playing.
