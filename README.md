@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="MOCHI — a dynamic island for Windows" width="100%">
+  <img src="assets/banner-christmas.svg" alt="MOCHI — a dynamic island for Windows" width="100%">
 </p>
 
 <p align="center">
